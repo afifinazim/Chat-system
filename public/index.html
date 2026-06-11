@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>TechCom chat system</h1>
+
+        <div id="login-container">
+            <input type="text" id="username" placeholder="Enter your name" required>
+            <button id="join-btn">Join Chat</button>
+        </div>
+
+        <div id="chat-container" style="display: none;">
+            <div class="chat-header">
+                <h3>Department Chat</h3>
+                <span id="connection-status">Connecting...</span>
+            </div>
+            
+            <div class="chat-main">
+                <div class="messages-area">
+                    <div id="messages"></div>
+                </div>
+
+                <div class="users-area">
+                    <h4>Online Users (<span id="user-count">0</span>)</h4>
+                    <ul id="users-list"></ul>
+                </div>
+            </div>
+
+            <div class="message-input">
+                <input type="text" id="message" placeholder="Type your message...">
+                <button id="send-btn">Send</button>
+            </div>
+
+            <div class="timestamp">
+                <small>Current Time: <span id="current-time"></span></small>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>
